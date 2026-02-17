@@ -1,38 +1,70 @@
-.App {
+/* Add this to your existing App.css or create a new one */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #12131a;
+  color: #ddd;
+}
+
+.app-container {
+  max-width: 400px;
+  margin: 80px auto;
+  background: #1e1f29;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #a3a7ff;
+  letter-spacing: 1.2px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.clock {
+  margin-top: 10px;
+  font-size: 1.15rem;
+  color: #c5c8ff;
+  line-height: 1.6;
+  user-select: none;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+button {
+  margin-top: 25px;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-shadow: 0 5px 15px rgba(125, 130, 255, 0.5);
   color: white;
+  font-weight: 600;
+  background: #7d82ff;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background: #5e64db;
+  box-shadow: 0 8px 20px rgba(94, 100, 219, 0.8);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.alarm-message {
+  margin-top: 30px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ff4d4d;
+  user-select: none;
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  0% {
+    text-shadow: 0 0 10px #ff4d4d;
   }
-  to {
-    transform: rotate(360deg);
+  100% {
+    text-shadow: 0 0 20px #ff0000;
   }
 }
