@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smart-alarm-clock/static/css/main.d356daeb.css",
+    "main.js": "/smart-alarm-clock/static/js/main.fbefa33f.js",
+    "index.html": "/smart-alarm-clock/index.html",
+    "main.d356daeb.css.map": "/smart-alarm-clock/static/css/main.d356daeb.css.map",
+    "main.fbefa33f.js.map": "/smart-alarm-clock/static/js/main.fbefa33f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d356daeb.css",
+    "static/js/main.fbefa33f.js"
+  ]
+}
